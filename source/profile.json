@@ -1,0 +1,56 @@
+{
+  "eye": {
+    "above": "engineering student, India",
+    "name": ["Priyam", "Kundu"],
+    "below": "building in silence"
+  },
+
+  "in focus": ["C", "Git", "GitHub", "VS Code"],
+  "coming into focus": ["C++", "Data structures", "UI design", "Photography", "Video editing"],
+
+  "screens": {
+    "seedhi": {
+      "about": "Seedhi asks a student why two resistors carry the same current, first in English and then in Hindi. The Hindi answer has the reason, so it reports a likely language gap.",
+      "lines": [
+        "<dim>student <white>[Both have the same current.]",
+        "<red>seedhi  <grey>Which path does the charge take?",
+        "<dim>student <white>[Because they are in series.]",
+        "<red>seedhi  <grey>Now the same question in Hindi.",
+        "<dim>student <white>[Charge ke paas ek hi raasta hai.]",
+        "",
+        "<red>likely language gap",
+        "<white>The idea is there. The English is not."
+      ]
+    },
+    "atm": {
+      "about": "ATM Simulator Pro running: a login, a withdrawal, and a second withdrawal refused by the daily limit.",
+      "lines": [
+        "Enter your PIN: [1234]",
+        "<white>Login Successful!",
+        "Enter your choice: [3]",
+        "Enter amount to withdraw: [2000]",
+        "<white>Please collect your cash.",
+        "<white>Remaining Balance = Rs. 8000.00",
+        "Enter your choice: [3]",
+        "Enter amount to withdraw: [4000]",
+        "<red>Exceeds daily limit! You can withdraw",
+        "<red>Rs. 3000.00 more today."
+      ]
+    },
+    "cafe": {
+      "about": "Cafe billing system running: a burger and a sandwich are ordered, and the bill comes out with ten percent off.",
+      "lines": [
+        "Enter item number : [3]",
+        "<white>Burger added.",
+        "Enter item number : [2]",
+        "<white>Sandwich added.",
+        "",
+        "<red>----- BILL -----",
+        "Total before discount : Rs 200.00",
+        "Discount              : Rs 20.00",
+        "<white>Final amount payable  : Rs 180.00",
+        "<red>Discount applied!"
+      ]
+    }
+  }
+}

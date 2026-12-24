@@ -68,7 +68,7 @@ Where it started: [unit converter](https://github.com/Voidkoji/unit-converter), 
 <p>
 <picture>
 <source media="(max-width: 600px)" srcset="assets/focus-phone.svg">
-<img src="assets/focus.svg" width="100%" alt="In focus: C, Git, GitHub, VS Code. Coming into focus: C++, data structures, UI design, photography, video editing.">
+<img src="assets/focus.svg" width="100%" alt="In focus: C, Git, GitHub, VS Code. Coming into focus: C++, Data structures, UI design, Photography, Video editing.">
 </picture>
 </p>
 
