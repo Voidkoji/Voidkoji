@@ -8,7 +8,7 @@
 </a>
 </p>
 
-I'm a first-year engineering student in India. I began with small C programs, and my latest project is **Seedhi**, made with Team Abyss: a study tool for students who think in Hindi and are examined in English. Away from the keyboard, I take photographs.
+I'm a first-year engineering student in India. My first real project is **Seedhi**, a study tool made with Team Abyss. Away from the keyboard, I take photographs.
 
 **I'm open to internships and small projects where I can learn by building.**
 
@@ -19,25 +19,15 @@ I'm a first-year engineering student in India. I began with small C programs, an
 <a href="https://www.instagram.com/non.literal/"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"></a>
 </p>
 
-## What I'm building
+## [Seedhi](https://github.com/Voidkoji/Seedhi)
 
 <a href="https://github.com/Voidkoji/Seedhi"><img align="right" width="420" src="assets/seedhi.svg" alt="Seedhi asks a student the same physics question in English and then in Hindi, and finds a likely language gap."></a>
 
-### [Seedhi](https://github.com/Voidkoji/Seedhi)
+**Is it the idea, or the English?**
 
-Is a wrong physics answer a missing idea, or only missing English? Seedhi finds out which, then gives the help that fits. It works offline, and it says so when it isn't sure.
+Many students think in Hindi and are examined in English. When an answer comes out incomplete, Seedhi finds out which of the two is missing, then gives the help that fits. It works offline, and it says so when it isn't sure.
 
 **Python, JavaScript.** Made with Team Abyss.
-
-<br clear="all">
-
-<a href="https://voidkoji.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-still.webp"><img align="right" width="420" src="assets/portfolio.webp" alt="The rooftop town from my portfolio going from day to night, then through rain, a festival and winter."></picture></a>
-
-### [voidkoji.github.io](https://voidkoji.github.io)
-
-My portfolio is an anime series. A painted town lives through one day as you scroll, and changing the student's outfit changes the weather.
-
-**JavaScript, WebGL.** Built with Claude. [Code](https://github.com/Voidkoji/voidkoji.github.io)
 
 <br clear="all">
 
@@ -54,8 +44,18 @@ My portfolio is an anime series. A painted town lives through one day as you scr
 
 **I'm learning** C++ with data structures and algorithms, UI design, photography ([@non.literal](https://www.instagram.com/non.literal/)) and video editing.
 
----
+## Next stop
 
-Have something I could help build? Write to **[voidkoji07@gmail.com](mailto:voidkoji07@gmail.com)**.
+<p>
+<a href="mailto:voidkoji07@gmail.com?subject=Your%20next%20stop">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/train-still.svg">
+<source media="(max-width: 600px)" srcset="assets/train-phone.svg">
+<img src="assets/train.svg" width="100%" alt="A student with a camera bag looks out of a train window at a town under a red sun. Station boards pass. Semester 1: C, Git, Seedhi. Semester 2: C++, data structures. First internship: your company here?">
+</picture>
+</a>
+</p>
 
-<sub>still sharpening the kunai</sub>
+The last board still needs a name. If it could be yours, write to **[voidkoji07@gmail.com](mailto:voidkoji07@gmail.com?subject=Your%20next%20stop)**.
+
+<sub>The town outside is from [my portfolio](https://voidkoji.github.io), where it has its own weather. Still sharpening the kunai.</sub>

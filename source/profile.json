@@ -8,6 +8,12 @@
   "in focus": ["C", "Git", "GitHub", "VS Code"],
   "coming into focus": ["C++", "Data structures", "UI design", "Photography", "Video editing"],
 
+  "train": [
+    { "station": "Semester 1", "what": "C, Git, Seedhi" },
+    { "station": "Semester 2", "what": "C++, data structures" },
+    { "station": "First internship", "what": "your company here?" }
+  ],
+
   "screens": {
     "seedhi": {
       "about": "Seedhi asks a student why two resistors carry the same current, first in English and then in Hindi. The Hindi answer has the reason, so it reports a likely language gap.",
@@ -20,36 +26,6 @@
         "",
         "<red>likely language gap",
         "<white>The idea is there. The English is not."
-      ]
-    },
-    "atm": {
-      "about": "ATM Simulator Pro running: a login, a withdrawal, and a second withdrawal refused by the daily limit.",
-      "lines": [
-        "Enter your PIN: [1234]",
-        "<white>Login Successful!",
-        "Enter your choice: [3]",
-        "Enter amount to withdraw: [2000]",
-        "<white>Please collect your cash.",
-        "<white>Remaining Balance = Rs. 8000.00",
-        "Enter your choice: [3]",
-        "Enter amount to withdraw: [4000]",
-        "<red>Exceeds daily limit! You can withdraw",
-        "<red>Rs. 3000.00 more today."
-      ]
-    },
-    "cafe": {
-      "about": "Cafe billing system running: a burger and a sandwich are ordered, and the bill comes out with ten percent off.",
-      "lines": [
-        "Enter item number : [3]",
-        "<white>Burger added.",
-        "Enter item number : [2]",
-        "<white>Sandwich added.",
-        "",
-        "<red>----- BILL -----",
-        "Total before discount : Rs 200.00",
-        "Discount              : Rs 20.00",
-        "<white>Final amount payable  : Rs 180.00",
-        "<red>Discount applied!"
       ]
     }
   }

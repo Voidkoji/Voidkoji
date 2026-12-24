@@ -23,6 +23,8 @@ jobs:
         run: python3 source/make.py
       - name: Draw the eye, if its words changed
         run: python3 source/eye.py
+      - name: Draw the train, if its stations changed
+        run: python3 source/train.py
       - name: Save the new pictures
         run: |
           git add assets README.md
