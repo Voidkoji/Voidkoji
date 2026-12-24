@@ -19,7 +19,7 @@ I'm a first-year engineering student in India. I began with small C programs, an
 <a href="https://www.instagram.com/non.literal/"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"></a>
 </p>
 
-## Things I've built
+## What I'm building
 
 <a href="https://github.com/Voidkoji/Seedhi"><img align="right" width="420" src="assets/seedhi.svg" alt="Seedhi asks a student the same physics question in English and then in Hindi, and finds a likely language gap."></a>
 
@@ -41,28 +41,6 @@ My portfolio is an anime series. A painted town lives through one day as you scr
 
 <br clear="all">
 
-<a href="https://github.com/Voidkoji/ATM-simulation-Pro"><img align="right" width="420" src="assets/atm.svg" alt="The ATM simulator running: a login, a withdrawal, and a second one refused by the daily limit."></a>
-
-### [ATM Simulator Pro](https://github.com/Voidkoji/ATM-simulation-Pro)
-
-A class assignment I kept extending: three users, a PIN that locks after three wrong tries, a daily limit, and a summary at the end.
-
-**C.** Menus, input checks and running totals.
-
-<br clear="all">
-
-<a href="https://github.com/Voidkoji/cafe-billing-system"><img align="right" width="420" src="assets/cafe.svg" alt="The cafe billing system running: a burger and a sandwich, then a bill with ten percent off."></a>
-
-### [Cafe billing system](https://github.com/Voidkoji/cafe-billing-system)
-
-Take an order from a small menu, and the bill comes out with the right discount already applied.
-
-**C.** Loops, a switch and an if-else ladder working as one program.
-
-<br clear="all">
-
-Where it started: [unit converter](https://github.com/Voidkoji/unit-converter), [BMI calculator](https://github.com/Voidkoji/bmi_calculator) and [first C programs](https://github.com/Voidkoji/c-fundamentals).
-
 ## What I can do, and what I'm learning
 
 <p>
@@ -72,7 +50,7 @@ Where it started: [unit converter](https://github.com/Voidkoji/unit-converter), 
 </picture>
 </p>
 
-**I use** C (seven programs so far, all public), Git, GitHub and VS Code.
+**I use** C, Git, GitHub and VS Code.
 
 **I'm learning** C++ with data structures and algorithms, UI design, photography ([@non.literal](https://www.instagram.com/non.literal/)) and video editing.
 
