@@ -21,7 +21,7 @@ I'm a first-year engineering student in India. My first real project is **Seedhi
 
 ## [Seedhi](https://github.com/Voidkoji/Seedhi)
 
-<a href="https://github.com/Voidkoji/Seedhi"><img align="right" width="420" src="assets/seedhi.svg" alt="Seedhi asks a student the same physics question in English and then in Hindi, and finds a likely language gap."></a>
+<a href="https://github.com/Voidkoji/Seedhi"><img align="right" width="420" src="assets/seedhi.svg" alt="Seedhi asks a student why two resistors carry the same current, first in English and then in Hindi. The Hindi answer has the reason, so it reports a likely language gap."></a>
 
 **Is it the idea, or the English?**
 

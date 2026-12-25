@@ -1,0 +1,24 @@
+name: Check before it goes live
+
+# Runs on every pull request. A green tick means it is safe to merge, a red cross says what to fix.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Get the tools
+        run: pip install --quiet --break-system-packages fonttools brotli numpy opencv-python-headless pillow
+      - name: Draw the screens, skills and buttons
+        run: python3 source/make.py
+      - name: Draw the eye, if its words changed
+        run: python3 source/eye.py
+      - name: Draw the train, if its stations changed
+        run: python3 source/train.py
+      - name: Look for missing pictures and broken links
+        run: python3 source/check.py

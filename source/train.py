@@ -9,7 +9,7 @@ If they have not changed, nothing is drawn. Use "python source/train.py again" t
 import json, sys
 import cv2, numpy as np
 from letters import FS, STYLE, SX, SY, Ascii, ch, cw, film, write
-from make import DISPLAY, HERE, MONO, OUT, esc, outline, stop
+from make import DISPLAY, HERE, MONO, OUT, describe, esc, outline, stop
 
 ART=str(HERE/'art')+'/'
 ss=lambda a,b,x:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1))
@@ -125,13 +125,13 @@ def tall(stops,p,where):
 label=lambda t,x,y,z,c:f'<path d="{outline(MONO,t,z,x,y)[0]}" fill="{c}"/>'
 
 if __name__=='__main__':
-    me=json.loads((HERE/'profile.json').read_text('utf-8'))['train']; WORDS=json.dumps(me,ensure_ascii=False).replace('--','- -'); old=OUT/'train.svg'
-    if old.exists() and f'<!-- words: {esc(WORDS)} -->' in old.read_text('utf-8') and 'again' not in sys.argv: print('the train already shows these stations'); sys.exit()
+    me=json.loads((HERE/'profile.json').read_text('utf-8'))['train']; WORDS=json.dumps(me,ensure_ascii=False).replace('--','- -')
     STOPS=[(i['station'],i['what']) for i in me]
+    ABOUT='A student with a camera bag looks out of a train window at a town under a red sun. Station boards pass. '+' '.join(f'{a}: {b}'+('' if b[-1:] in '.?!' else '.') for a,b in STOPS); describe('train.svg',ABOUT); old=OUT/'train.svg'
+    if old.exists() and f'<!-- words: {esc(WORDS)} -->' in old.read_text('utf-8') and 'again' not in sys.argv: print('the train already shows these stations'); sys.exit()
     if len(STOPS)!=3: stop('"train" needs three stations: the one behind, the one now, and the one ahead.')
     for a,b in STOPS:
         if len(a)>18: stop(f'the station name "{a}" is too long. 18 letters fit.')
         if len(b)>22: stop(f'"{b}" is too long for a station board. 22 letters fit.')
-    ABOUT='A student with a camera bag looks out of a train window at a town under a red sun. Station boards pass: '+'; '.join(f'{a}: {b}' for a,b in STOPS)+'.'
     NOTE=26; build('train.svg',View(960,324,(556,128),92,232,150,560,304,(806,88),560,(66,206,346,486,626,930),(10,16,950,300),38,529),1280,576,432,(66,112,462,172),62,wide)
     NOTE=22; build('train-phone.svg',View(480,270,(262,112),74,190,120,470,250,(378,86),440,(52,162,272,452),(8,14,472,246),34,625),640,566,360,(26,152,336,138),46,tall)
