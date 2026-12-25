@@ -36,6 +36,13 @@ def save(name, svg):
     print("drew", name)
 
 
+def describe(picture, about):
+    """The words that screen readers and search engines get for a picture. They sit in the main README.md, and this keeps them in step with the picture."""
+    readme = HERE.parent / "README.md"; old = readme.read_text("utf-8")
+    new = re.sub(rf'(<img [^>]*src="assets/{re.escape(picture)}"[^>]*alt=")[^"]*', lambda m: m[1] + esc(about), old)
+    if new != old: readme.write_text(new, "utf-8", newline="\n"); print("described", picture, "in README.md")
+
+
 def outline(font, text, size, x, y):
     """Text as a shape, so it looks the same on every device. Returns the shape and where it ends."""
     f = TTFont(font); glyphs = f.getGlyphSet(); letters = f.getBestCmap(); k = size / f["head"].unitsPerEm; shape = ""
@@ -174,9 +181,6 @@ if __name__ == "__main__":
         stop(f"line {e.lineno} could not be read. A comma or a quote mark is probably missing there or on the line before.")
     for name, s in me["screens"].items():
         if not re.fullmatch(r"[a-z0-9-]+", name): stop(f'call the screen "{name}" something with only small letters, numbers and dashes.')
-        screen(name, s["about"], s["lines"])
-    about = panel("focus.svg", me["in focus"], me["coming into focus"], False); panel("focus-phone.svg", me["in focus"], me["coming into focus"], True)
+        screen(name, s["about"], s["lines"]); describe(f"{name}.svg", s["about"])
+    describe("focus.svg", panel("focus.svg", me["in focus"], me["coming into focus"], False)); panel("focus-phone.svg", me["in focus"], me["coming into focus"], True)
     for b in (("portfolio", "Portfolio", True), ("email", "Email me", False), ("linkedin", "LinkedIn", False), ("instagram", "Instagram", False)): button(*b)
-    # the words that screen readers and search engines get for the skills picture
-    readme = HERE.parent / "README.md"; old = readme.read_text("utf-8"); new = re.sub(r'(<img src="assets/focus\.svg"[^>]*alt=")[^"]*', lambda m: m[1] + esc(about), old)
-    if new != old: readme.write_text(new, "utf-8", newline="\n"); print("updated README.md")

@@ -8,7 +8,7 @@ The words come from "eye" in profile.json. If they have not changed, nothing is 
 import json, sys
 import cv2, numpy as np
 from letters import FS, STYLE, Ascii, ch, cw, film, write
-from make import DISPLAY, HERE, MONO, OUT, esc, outline, stop
+from make import DISPLAY, HERE, MONO, OUT, describe, esc, outline, stop
 
 # ---------------------------------------------------------------- the eye
 W,H=960,360; Y,X=np.mgrid[0:H,0:W].astype(np.float32)
@@ -114,12 +114,12 @@ def build(name,W,H,EH,frames,pos,k,glow,texts,corner,rec):
 
 if __name__=='__main__':
     me=json.loads((HERE/'profile.json').read_text('utf-8'))['eye']; above,below,name=me['above'],me['below'],me['name']; WORDS=json.dumps(me,ensure_ascii=False,sort_keys=True).replace('--','- -')
+    ABOUT=f'{" ".join(name)}, {above}. {below[:1].upper()+below[1:]}. An eye made of moving text, with a camera lens for an iris, looks around, focuses and takes a picture.'; describe('hero.svg',ABOUT)
     old=OUT/'hero.svg'
     if old.exists() and f'<!-- words: {esc(WORDS)} -->' in old.read_text('utf-8') and 'again' not in sys.argv: print('the eye already shows these words'); sys.exit()
     for t in(above,below):
         if len(t)>34: stop(f'"{t}" is too long for the eye. 34 letters fit.')
     if len(name)!=2: stop('"name" needs two words, one for each line.')
-    ABOUT=f'{" ".join(name)}, {above}. {below[:1].upper()+below[1:]}. An eye made of text, with a camera lens for an iris, looks around, focuses and takes a picture.'
     big=[]; pos=[]; small=[]; at=[]; cut=lambda q:cv2.resize(q[:,PX:PX+640].astype(np.float32),(480,270),interpolation=cv2.INTER_AREA)
     for i in range(N):
         o,gx,gy,ap,turn,wave=state(i); im,red,(ix,iy)=scene(o,gx,gy,ap,turn,wave,i/FPS)

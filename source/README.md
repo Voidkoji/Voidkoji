@@ -20,7 +20,7 @@ Open [`profile.json`](profile.json) and find `"train"`. It has three stations: t
 ],
 ```
 
-A station name holds 18 letters and the line under it holds 22. When a company says yes, put its name on the last board. The same words are in the `alt="..."` of the train picture in the main `README.md`, for people who cannot see it, so change them there too.
+A station name holds 18 letters and the line under it holds 22. When a company says yes, put its name on the last board. The description for people who cannot see the picture changes by itself.
 
 ## When you have learned something
 
@@ -51,6 +51,13 @@ How a line in a screen works:
 | an empty line | a gap |
 
 A screen holds 11 lines of 47 letters. A normal picture or GIF works as well: put it in `assets` and use its name in the `README.md`.
+
+## Try it safely: a pull request
+
+This is how teams work, and it is a good habit to show. When you commit, choose **Create a new branch and start a pull request** instead of committing straight to `main`. Your change waits there while GitHub draws the pictures and looks for missing pictures and broken links.
+
+- **Green tick:** press **Merge pull request**, and it goes live.
+- **Red cross:** open it. The last lines say what to fix. Your profile has not changed.
 
 ## If something is wrong
 
